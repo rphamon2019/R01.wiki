@@ -1,6 +1,12 @@
-[출처](https://medium.com/@psychet_learn/git-%EC%82%AC%EC%9A%A9%EB%B2%95-3%EC%9E%A5-github-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-f53e765844e3)  https://medium.com/@psychet_learn/git-%EC%82%AC%EC%9A%A9%EB%B2%95-3%EC%9E%A5-github-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-f53e765844e3
+## 1. GitHub 이란 
+> 출처1 : https://blog.naver.com/algorithmjobs/221327059445
 
-## 1. GitHub 이란
+> 출처2 : https://brunch.co.kr/@thswlsgh/7
+
+> 출처3 : https://medium.com/@psychet_learn/git-%EC%82%AC%EC%9A%A9%EB%B2%95-3%EC%9E%A5-github-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-f53e765844e3
+
+***
+
 깃허브(GitHub)는 분산 버전 관리 툴인 깃(Git)을 사용하는 프로젝트를 지원하는 웹호스팅 서비스입니다.
 깃허브(GitHub)는 버전 관리와 협업을 위한 코드 호스팅 플랫폼입니다.
 깃Git은 소스코드를 효과적으로 관리하기 위해 개발된 분산형 버전 관리 시스템입니다.
@@ -15,7 +21,7 @@
 
 ## 2. GitHub 계정 만들기
 
-## 3. Project 관리하기
+## 3. Project 관리하기 (출처 : https://gurumee92.tistory.com/114)
 회사/프로젝트의 질문, 새로운 기능, 개선 사항, 버그 픽스 등 회사에서 할 수 있는 모든 논의 사항들을 공유 및 관리할 수 있습니다. 
 ### project 생성하기 
 project를 생성하기 전에 우선 repository가 준비되어 있어야 합니다. 

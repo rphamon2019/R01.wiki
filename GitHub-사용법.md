@@ -50,6 +50,7 @@ Git 저장소를 웹서비스로 제공
 
 
 ### GitHub Desktop 
+https://desktop.github.com/
 
 
 ## 2. GitHub 계정 만들기

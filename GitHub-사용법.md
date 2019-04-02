@@ -88,3 +88,12 @@ project를 생성하기 전에 우선 repository가 준비되어 있어야 합�
 그러면 다음 입력 모달이 뜹니다. 필요 정보를 넣은 후, Convert to issue 버튼을 클릭해 주세요. 
 
 그러면 티켓의 모양이 약간 변할 것입니다. 이후에 Issues 메뉴를 눌러 이슈가 발급된 것을 확인해주세요. 
+
+## 4. RStudio - GitHub 연동 
+> 출처 : http://datum.io/rrstudiogithub-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0/
+***
+
+
+## 5. Python(PyCharm) - GitHub 연동
+> 출처 : https://lsjsj92.tistory.com/364
+*** 

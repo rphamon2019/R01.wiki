@@ -7,6 +7,7 @@
 
 > 출처4 : https://youtu.be/p3aPTfgExOw (간결하게 설명된 유튜브 영상) 
 
+> 참고자료 : https://www.slideshare.net/ibare/dvcs-git?next_slideshow=1 (슬라이드) 
 ***
 
 ### Git 
